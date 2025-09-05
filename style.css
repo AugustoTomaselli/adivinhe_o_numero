@@ -1,0 +1,63 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+    background-color: #fff;
+    padding: 2em;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    color: #333;
+}
+
+p {
+    color: #666;
+}
+
+.resultado {
+    margin-top: 1em;
+}
+
+.mensagem {
+    font-weight: bold;
+    color: #d9534f; /* Cor padrão para 'errou' */
+}
+
+.vitoria {
+    color: #5cb85c; /* Cor para 'acertou' */
+}
+
+.input-area {
+    margin-top: 1.5em;
+}
+
+.campoPalpite {
+    padding: 0.5em;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 80px;
+}
+
+.enviarPalpite {
+    padding: 0.5em 1em;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.enviarPalpite:hover {
+    background-color: #0056b3;
+}
